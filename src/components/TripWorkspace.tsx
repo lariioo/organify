@@ -59,23 +59,23 @@ export function TripWorkspace({
 
   return (
     <div className="min-h-dvh flex flex-col">
-      {/* Compact Header */}
-      <header className="lake-gradient text-white">
-        <div className="max-w-5xl mx-auto px-3 sm:px-6 pt-3 pb-1.5">
-          {/* Top row */}
+      {/* Clean Flat Header */}
+      <header className="bg-white dark:bg-zinc-950 border-b border-zinc-200 dark:border-zinc-800">
+        <div className="max-w-5xl mx-auto px-3 sm:px-6 pt-3">
+          {/* Top bar */}
           <div className="flex items-center justify-between gap-2">
             <button
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-semibold transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-2 py-1 -ml-2 rounded-md text-xs font-medium text-zinc-500 hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors cursor-pointer"
             >
               <ArrowLeft className="w-3.5 h-3.5" />
               Viajes
             </button>
 
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-1">
               <button
                 onClick={() => exportTripToJson(trip)}
-                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-xs font-semibold transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-md text-xs font-medium text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 transition-colors cursor-pointer"
                 title="Exportar viaje como JSON"
               >
                 <Download className="w-3.5 h-3.5" />
@@ -83,25 +83,25 @@ export function TripWorkspace({
               </button>
               <button
                 onClick={onToggleTheme}
-                className="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 transition-colors cursor-pointer"
+                className="p-1.5 rounded-md text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors cursor-pointer"
                 aria-label="Cambiar tema"
               >
-                {theme === 'dark' ? <Sun className="w-3.5 h-3.5" /> : <Moon className="w-3.5 h-3.5" />}
+                {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
               </button>
             </div>
           </div>
 
-          {/* Title + Totals */}
-          <div className="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          {/* Title + Compact Totals */}
+          <div className="mt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div className="min-w-0">
               <input
                 type="text"
                 value={trip.name}
                 onChange={(e) => patchTrip({ name: e.target.value })}
                 aria-label="Nombre del viaje"
-                className="bg-transparent text-lg sm:text-xl font-extrabold tracking-tight text-white placeholder-sky-200 focus:outline-none focus:bg-white/10 rounded px-1 -mx-1 w-full"
+                className="bg-transparent text-base sm:text-lg font-semibold tracking-tight text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 focus:outline-none focus:bg-zinc-100 dark:focus:bg-zinc-900 rounded px-1 -mx-1 w-full"
               />
-              <div className="flex items-center gap-1 text-sky-100/90 text-xs">
+              <div className="flex items-center gap-1 text-zinc-500 dark:text-zinc-400 text-xs">
                 <MapPin className="w-3 h-3 shrink-0" />
                 <input
                   type="text"
@@ -109,34 +109,34 @@ export function TripWorkspace({
                   placeholder="Añadir destino..."
                   onChange={(e) => patchTrip({ destination: e.target.value })}
                   aria-label="Destino"
-                  className="bg-transparent text-sky-100 placeholder-sky-200/70 focus:outline-none focus:bg-white/10 rounded px-1 -mx-1 w-full max-w-xs"
+                  className="bg-transparent text-zinc-500 dark:text-zinc-400 placeholder-zinc-400 focus:outline-none focus:bg-zinc-100 dark:focus:bg-zinc-900 rounded px-1 -mx-1 w-full max-w-xs"
                 />
               </div>
             </div>
 
-            <div className="flex items-center gap-3 bg-white/15 rounded-xl px-3 py-2 border border-white/15 shrink-0 self-start sm:self-auto">
+            <div className="flex items-center gap-4 text-xs shrink-0 self-start sm:self-auto py-1">
               <div>
-                <div className="text-[10px] uppercase tracking-wider text-sky-100/80 font-semibold leading-none">
+                <span className="text-zinc-400 dark:text-zinc-500 block text-[10px] uppercase tracking-wider">
                   Total
-                </div>
-                <div className="font-mono-num text-base sm:text-lg font-extrabold mt-0.5 leading-none">
+                </span>
+                <span className="font-mono-num text-sm sm:text-base font-semibold text-zinc-900 dark:text-zinc-100">
                   {formatEuro(summary.grandTotal)}
-                </div>
+                </span>
               </div>
-              <div className="h-6 w-px bg-white/25" />
+              <div className="h-6 w-px bg-zinc-200 dark:bg-zinc-800" />
               <div>
-                <div className="text-[10px] uppercase tracking-wider text-sky-100/80 font-semibold leading-none">
+                <span className="text-zinc-400 dark:text-zinc-500 block text-[10px] uppercase tracking-wider">
                   Por persona
-                </div>
-                <div className="font-mono-num text-base sm:text-lg font-extrabold mt-0.5 leading-none">
+                </span>
+                <span className="font-mono-num text-sm sm:text-base font-semibold text-zinc-900 dark:text-zinc-100">
                   {formatEuro(summary.perPerson)}
-                </div>
+                </span>
               </div>
             </div>
           </div>
 
-          {/* Navigation Tabs */}
-          <nav className="tabs-scroll mt-3 flex gap-1 overflow-x-auto pb-2.5 -mx-1 px-1">
+          {/* Underline Navigation Tabs */}
+          <nav className="tabs-scroll mt-2.5 flex gap-1 overflow-x-auto pb-2 -mx-1 px-1">
             {TABS.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;
@@ -144,10 +144,10 @@ export function TripWorkspace({
                 <button
                   key={tab.id}
                   onClick={() => setActiveTab(tab.id)}
-                  className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs font-medium whitespace-nowrap transition-colors cursor-pointer ${
                     isActive
-                      ? 'bg-white text-sky-700 shadow-sm'
-                      : 'text-sky-100 hover:bg-white/15'
+                      ? 'bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900'
+                      : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900'
                   }`}
                 >
                   <Icon className="w-3.5 h-3.5" />

@@ -5,6 +5,7 @@
 @layer base {
   body {
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.01em;
   }
 
   .font-mono-num {
@@ -13,18 +14,10 @@
   }
 }
 
-.lake-gradient {
-  background: linear-gradient(135deg, #0284c7 0%, #0369a1 50%, #1d4ed8 100%);
-}
-
-.dark .lake-gradient {
-  background: linear-gradient(135deg, #0c4a6e 0%, #0f172a 60%, #1e1b4b 100%);
-}
-
 /* Thin subtle horizontal scrollbar positioned cleanly below nav tabs */
 .tabs-scroll {
   scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 0.35) transparent;
+  scrollbar-color: rgba(113, 113, 122, 0.35) transparent;
 }
 
 .tabs-scroll::-webkit-scrollbar {
@@ -36,10 +29,10 @@
 }
 
 .tabs-scroll::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.35);
+  background-color: rgba(113, 113, 122, 0.35);
   border-radius: 9999px;
 }
 
 .tabs-scroll::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(113, 113, 122, 0.55);
 }

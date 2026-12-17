@@ -38,12 +38,12 @@ export const FUEL_PRESETS: FuelPreset[] = [
 ];
 
 export const AVATAR_COLORS = [
-  '#0284c7',
-  '#10b981',
-  '#f59e0b',
-  '#8b5cf6',
-  '#ec4899',
-  '#ef4444',
-  '#06b6d4',
-  '#84cc16',
+  '#18181b',
+  '#3f3f46',
+  '#52525b',
+  '#334155',
+  '#475569',
+  '#1e3a5f',
+  '#365314',
+  '#7c2d12',
 ];
