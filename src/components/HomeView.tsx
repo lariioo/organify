@@ -82,7 +82,7 @@ export function HomeView({
     <div className="min-h-screen flex flex-col">
       {/* Hero Banner */}
       <header className="lake-gradient text-white relative overflow-hidden">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-14 sm:pb-16">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-10 sm:pb-12">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-xl bg-white/15 backdrop-blur flex items-center justify-center border border-white/25">
@@ -154,7 +154,7 @@ export function HomeView({
       </header>
 
       {/* Saved Trips Section ("Cargar viaje") */}
-      <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 -mt-6 pb-16">
+      <main className="relative z-10 flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 mt-6 sm:mt-8 pb-16">
         <section className="bg-white dark:bg-slate-900 rounded-2xl shadow-xl shadow-slate-900/5 border border-slate-200 dark:border-slate-800 p-5 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
             <div className="flex items-center gap-2.5">
