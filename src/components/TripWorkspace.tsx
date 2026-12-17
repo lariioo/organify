@@ -58,10 +58,10 @@ export function TripWorkspace({
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-dvh flex flex-col">
       {/* Compact Header */}
       <header className="lake-gradient text-white">
-        <div className="max-w-5xl mx-auto px-3 sm:px-6 pt-3 pb-3">
+        <div className="max-w-5xl mx-auto px-3 sm:px-6 pt-3 pb-1.5">
           {/* Top row */}
           <div className="flex items-center justify-between gap-2">
             <button
@@ -136,7 +136,7 @@ export function TripWorkspace({
           </div>
 
           {/* Navigation Tabs */}
-          <nav className="mt-3 flex gap-1 overflow-x-auto pb-0.5 -mx-1 px-1">
+          <nav className="tabs-scroll mt-3 flex gap-1 overflow-x-auto pb-2.5 -mx-1 px-1">
             {TABS.map((tab) => {
               const Icon = tab.icon;
               const isActive = activeTab === tab.id;

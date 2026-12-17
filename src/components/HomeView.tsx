@@ -78,7 +78,7 @@ export function HomeView({
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-dvh flex flex-col">
       {/* Compact Header */}
       <header className="lake-gradient text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-4 sm:py-5">
